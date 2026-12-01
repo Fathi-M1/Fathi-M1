@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0D1117,50:312E81,100:0D1117&section=header" width="100%" alt="" />
+  <img src="assets/banner.jpg" width="100%" alt="" />
 </p>
 
 <h1 align="center">Fathi Mahad</h1>

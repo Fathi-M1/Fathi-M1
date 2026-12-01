@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://github.com/Fathi-M1">
-    <img src="https://img.shields.io/badge/GitHub-Fathi--M1-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://ca.pinterest.com/pin/1006413847957331090/" alt="GitHub" />
   </a>
 </p>
 
